@@ -41,7 +41,6 @@ static const char * const format_string_map[] = {
     "AUDIO_FORMAT_PCM_32_BIT",      /* "PCM_FORMAT_S32_LE", */
     "AUDIO_FORMAT_PCM_8_BIT",       /* "PCM_FORMAT_S8", */
     "AUDIO_FORMAT_PCM_8_24_BIT",    /* "PCM_FORMAT_S24_LE", */
-    "AUDIO_FORMAT_PCM_24_BIT_PACKED"/* "PCM_FORMAT_S24_3LE" */
 };
 
 extern int8_t const pcm_format_value_map[50];

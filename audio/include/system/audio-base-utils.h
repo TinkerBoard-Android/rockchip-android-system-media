@@ -165,6 +165,9 @@ static CONST_ARRAY audio_devices_t AUDIO_DEVICE_OUT_ALL_ARRAY[] = {
     AUDIO_DEVICE_OUT_BLUETOOTH_A2DP_HEADPHONES, // 0x00000100u
     AUDIO_DEVICE_OUT_BLUETOOTH_A2DP_SPEAKER,    // 0x00000200u
     AUDIO_DEVICE_OUT_HDMI,                      // 0x00000400u, OUT_AUX_DIGITAL
+//-----------------------rk code----------
+    VX_ROCKCHIP_OUT_HDMI0,
+//----------------------------------------
     AUDIO_DEVICE_OUT_ANLG_DOCK_HEADSET,         // 0x00000800u
     AUDIO_DEVICE_OUT_DGTL_DOCK_HEADSET,         // 0x00001000u
     AUDIO_DEVICE_OUT_USB_ACCESSORY,             // 0x00002000u
@@ -175,6 +178,9 @@ static CONST_ARRAY audio_devices_t AUDIO_DEVICE_OUT_ALL_ARRAY[] = {
     AUDIO_DEVICE_OUT_HDMI_ARC,                  // 0x00040000u
     AUDIO_DEVICE_OUT_HDMI_EARC,                 // 0x00040001u,
     AUDIO_DEVICE_OUT_SPDIF,                     // 0x00080000u
+//-----------------------rk code----------
+    VX_ROCKCHIP_OUT_SPDIF0,
+//----------------------------------------
     AUDIO_DEVICE_OUT_FM,                        // 0x00100000u
     AUDIO_DEVICE_OUT_AUX_LINE,                  // 0x00200000u
     AUDIO_DEVICE_OUT_SPEAKER_SAFE,              // 0x00400000u

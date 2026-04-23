@@ -67,12 +67,6 @@ static inline std::string audio_find_readable_configuration_file(const char* fil
  */
 static inline std::string audio_get_audio_policy_config_file() {
     static constexpr const char *apmXmlConfigFileName = "audio_policy_configuration.xml";
-//-----------------------rk code----------
-    static constexpr const char *apmMultiAudioXmlConfigFileName =
-            "audio_policy_configuration_multihal.xml";
-    static constexpr const char *apmSingleAudioXmlConfigFileName =
-            "audio_policy_configuration_singlehal.xml";
-//----------------------------------------
     static constexpr const char *apmA2dpOffloadDisabledXmlConfigFileName =
             "audio_policy_configuration_a2dp_offload_disabled.xml";
     static constexpr const char *apmLeOffloadDisabledXmlConfigFileName =
@@ -104,19 +98,6 @@ static inline std::string audio_get_audio_policy_config_file() {
         audioPolicyXmlConfigFile = audio_find_readable_configuration_file(
                 apmBluetoothLegacyHalXmlConfigFileName);
     }
-//-----------------------rk code----------
-    std::string audioMultiPolicyXmlConfigFile = audio_find_readable_configuration_file(
-            apmMultiAudioXmlConfigFileName);
-    std::string audioSinglePolicyXmlConfigFile = audio_find_readable_configuration_file(
-            apmSingleAudioXmlConfigFileName);
-
-    if (audioPolicyXmlConfigFile.empty()) {
-        if (!audioMultiPolicyXmlConfigFile.empty())
-            return audioMultiPolicyXmlConfigFile;
-        if (!audioSinglePolicyXmlConfigFile.empty())
-            return audioSinglePolicyXmlConfigFile;
-    }
-//----------------------------------------
     return audioPolicyXmlConfigFile.empty() ?
             audio_find_readable_configuration_file(apmXmlConfigFileName) : audioPolicyXmlConfigFile;
 }
